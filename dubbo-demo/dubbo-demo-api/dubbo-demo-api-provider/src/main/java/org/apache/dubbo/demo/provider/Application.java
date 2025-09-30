@@ -26,7 +26,8 @@ import org.apache.dubbo.demo.DemoService;
 
 public class Application {
 
-    private static final String REGISTRY_URL = "zookeeper://127.0.0.1:2181";
+//    private static final String REGISTRY_URL = "zookeeper://127.0.0.1:2181";
+    private static final String REGISTRY_URL = "nacos://127.0.0.1:8848";
 
     public static void main(String[] args) {
         startWithBootstrap();
